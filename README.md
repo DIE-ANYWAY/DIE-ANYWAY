@@ -19,5 +19,11 @@ drawing by my papi [@Asphyxixate](https://github.com/Asphyxixate) and the wiki p
   The first belongs to me and the second oc belongs to my wife</details></div>
 
 
+<div align="center">
+ <details><summary>Phanuel Kaiser (The Emperor) stuff</summary>
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/d3495a05-4425-488b-8224-ac83b965065b" /> <img width="188"  alt="image" src="https://github.com/user-attachments/assets/c7dbd13a-645e-46cb-ab0b-9319781da502" />
 
+Isn't she great? 😻😽
 
+Drawings soon maybe I just wanna show off this loser 💌💌💌
+</details></div>
