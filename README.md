@@ -22,5 +22,7 @@ drawing by my papi [@Asphyxixate](https://github.com/Asphyxixate) and the wiki p
 
 <div align="center">
 
- [<img width="25" alt="image" src="https://github.com/user-attachments/assets/c208fb8e-d7a9-4974-8156-e04dc52c292a" />
+ [<img width="50" alt="image" src="https://github.com/user-attachments/assets/c208fb8e-d7a9-4974-8156-e04dc52c292a" />
 ](https://toyhou.se/itoshiling)
+
+Click the can, I beg... 🥺
